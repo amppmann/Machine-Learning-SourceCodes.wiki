@@ -10,8 +10,7 @@
 --
 - [ ] **[Machine Learning Lab Manual](https://amppmann.github.io/Machine-Learning-SourceCodes/%7BMachine%20Learning%7D-Lab%20Manual.pdf)**
 
-**` 👇 DOWNLOAD-ALL DATASETS 👇`**
---
+#### **` 👇 DOWNLOAD-ALL DATASETS 👇`**
 
 
 - [x] **[Preprocessing.csv](https://amppmann.github.io/Machine-Learning-SourceCodes/pre_data.csv)**
